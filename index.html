@@ -5,47 +5,48 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Mirra Sangal</title>
 <meta name="description" content="Mirra Sangal. Applied math graduate from UCLA, building Couture Theory and looking to join an early-stage startup in San Francisco.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap">
 <style>
+  * { box-sizing: border-box; }
   body {
-    margin: 0;
-    padding: 40px 24px 80px;
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 2rem;
     background: #fff;
-    color: #262626;
-    font: 18px/1.65 Inter, system-ui, sans-serif;
+    color: #333;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.5;
   }
-  .page { max-width: 920px; margin: 0 auto; }
-  a { color: #2f5fa8; }
-  a:hover { color: #1f3f73; }
-  p { margin: 0 0 24px; }
+  a { color: #3974bd; }
+  a:hover { color: #2a5a96; }
+  p { margin: 0 0 1rem; font-size: 0.95rem; }
 
-  nav { display: flex; flex-wrap: wrap; justify-content: center; gap: 20px; margin-bottom: 48px; }
-  nav a, nav span { color: #262626; text-decoration: none; padding: 10px 2px; }
+  nav { display: flex; flex-wrap: wrap; justify-content: center; gap: 1rem; margin-bottom: 2rem; }
+  nav a, nav span { color: #333; text-decoration: none; }
   nav a:hover { text-decoration: underline; }
   nav .current { font-weight: 700; }
-  nav .soon { color: #6b6b6b; }
+  nav .soon { color: #666; }
 
-  h1 { margin: 0 0 28px; font-size: 28px; line-height: 1.2; }
-  .links { display: flex; flex-wrap: wrap; gap: 26px; margin-bottom: 12px; font-size: 17px; }
-  .links a { color: #262626; padding: 8px 0; }
-  .places { margin-bottom: 28px; font-size: 17px; color: #595959; }
+  h1 { margin: 2rem 0 1rem; font-size: 1.5rem; font-weight: 600; line-height: 1.5; }
+  .links { display: flex; flex-wrap: wrap; gap: 1.5rem; margin-bottom: 1rem; font-size: 0.9rem; }
+  .links a { color: #333; }
+  .places { margin: 0.5rem 0 0; font-size: 0.75rem; color: #666; }
 
-  .intro { display: flex; flex-wrap: wrap; gap: 32px 56px; align-items: flex-start; }
-  .bio { flex: 1 1 440px; min-width: 0; }
+  .intro { display: flex; flex-wrap: wrap; gap: 1.5rem 2.5rem; align-items: flex-start; }
+  .bio { flex: 1 1 400px; min-width: 0; }
   .bio p:last-child { margin-bottom: 0; }
-  .photo { flex: 0 1 300px; width: 300px; height: auto; display: block; }
+  .photo-wrap { flex: 0 1 220px; width: 220px; margin: 0; }
+  .photo { width: 100%; height: auto; display: block; }
 
-  h2 { margin: 40px 0 14px; font-size: 18px; }
-  .projects { display: flex; flex-wrap: wrap; gap: 24px 40px; }
-  .project { flex: 1 1 220px; min-width: 0; }
-  .project h3 { margin: 0 0 4px; font-size: 18px; font-weight: 500; }
-  .project p { margin: 0; font-size: 16px; line-height: 1.55; color: #595959; }
+  h2 { margin: 1.5rem 0 1rem; font-size: 1.2rem; font-weight: 600; }
+  .projects { display: flex; flex-wrap: wrap; gap: 1rem 2.5rem; }
+  .project { flex: 1 1 180px; min-width: 0; }
+  .project h3 { margin: 0 0 0.25rem; font-size: 0.95rem; font-weight: 500; }
+  .project p { margin: 0; font-size: 0.875rem; color: #666; }
+
+  @media (max-width: 700px) { body { padding: 1rem; } }
 </style>
 </head>
 <body>
-<div class="page">
 
   <nav>
     <a class="current" href="index.html">About</a>
@@ -63,16 +64,16 @@
     <a href="https://x.com/mirrasangal_">X</a>
   </div>
 
-  <p class="places">Mumbai, Hong Kong, Vietnam, Philippines, LA, and now SF</p>
-
   <div class="intro">
     <div class="bio">
-      <p>I just graduated from UCLA with a degree in applied mathematics. While I was there I did machine learning research and worked on spotting money laundering in Ethereum transaction data. I also co-founded the UCLA chapter of Ascend Consulting, which grew from 5 to 50 people and worked with six early-stage startups.</p>
-      <p>During college, I also ran outbound and cleaned up the sales pipeline as a GTM intern at a neurotech startup, and built customer models at Manulife.</p>
+      <p>I just graduated from UCLA, where I studied applied mathematics. At UCLA I did a lot of machine learning research, netoworks research for detecting money laundering and also computational biology research at Dr. David Eisenberg's lab where I helped make protein models. I was also incolved at UCLA UBS, Scholars of Finance and helped foun the UCLA chapter of Ascend Consulting Group.</p>
       <p>Right now I'm building <a href="#projects">Couture Theory</a> and looking to join an early-stage startup in San Francisco.</p>
-      <p>For fun, I like boxing, running, fashion, and making dumplings.</p>
+      <p>For fun, I like boxing, running, experimenting with fashion, or on the hunt for good dumplings.</p>
     </div>
-    <img class="photo" src="mirra-sangal.jpg" width="960" height="1200" alt="Mirra Sangal, smiling, in a dark blazer and light vest">
+    <figure class="photo-wrap">
+      <img class="photo" src="mirra-sangal.jpg" width="960" height="1200" alt="Mirra Sangal, smiling, in a dark blazer and light vest">
+      <figcaption class="places">📍 I was born in Mumbai and later moved to Hong Kong, then Vietnam and Philippines, and now SF</figcaption>
+    </figure>
   </div>
 
   <h2 id="projects">Projects</h2>
@@ -92,6 +93,5 @@
     </div>
   </div>
 
-</div>
 </body>
 </html>
